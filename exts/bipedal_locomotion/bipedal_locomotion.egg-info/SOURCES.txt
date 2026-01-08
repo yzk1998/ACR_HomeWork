@@ -1,0 +1,12 @@
+pyproject.toml
+setup.py
+bipedal_locomotion/__init__.py
+bipedal_locomotion/ui_extension_example.py
+bipedal_locomotion.egg-info/PKG-INFO
+bipedal_locomotion.egg-info/SOURCES.txt
+bipedal_locomotion.egg-info/dependency_links.txt
+bipedal_locomotion.egg-info/requires.txt
+bipedal_locomotion.egg-info/top_level.txt
+bipedal_locomotion/assets/usd/PF_TRON1A/config.yaml
+bipedal_locomotion/assets/usd/SF_TRON1A/config.yaml
+bipedal_locomotion/assets/usd/WF_TRON1A/config.yaml

@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: bipedal_locomotion
+Version: 0.1.0
+Summary: Bipedal locomotion extension for Isaac Lab
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: protobuf<5.0.0,>=3.20.2
+Requires-Dist: h5py
+Requires-Dist: tensorboard
+Requires-Dist: moviepy
